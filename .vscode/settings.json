@@ -1,0 +1,11 @@
+{
+    "java.project.referencedLibraries": [
+        "c:/tomcat/apache-tomcat-10.1.52/lib/servlet-api.jar",
+        "c:/tomcat/apache-tomcat-10.1.52/lib/jsp-api.jar",
+        "c:/tomcat/apache-tomcat-10.1.52/lib/el-api.jar",
+        "c:/tomcat/apache-tomcat-10.1.52/webapps/varanasi/WEB-INF/lib/**/*.jar"
+    ],
+    "java.project.sourcePaths": [
+        "WEB-INF/classes"
+    ]
+}
